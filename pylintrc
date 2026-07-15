@@ -1,0 +1,21 @@
+[MASTER]
+disable=
+    missing-docstring,
+    invalid-name,
+    line-too-long,
+    consider-using-f-string,
+    too-many-locals,
+    too-many-arguments,
+    too-many-branches,
+    too-many-statements,
+    broad-except,
+    protected-access,
+    unused-argument,
+    unused-variable
+
+[FORMAT]
+max-line-length=100
+indent-string='    '
+
+[BASIC]
+good-names=i,j,k,ex,Run,_,id,x,y,z,df,ax,cm
